@@ -71,11 +71,15 @@ function CartPage() {
             <div className="space-y-4">
               {items.map((row) => (
                 <div key={row.id} className="bg-card rounded-2xl border border-border p-4 flex gap-4 shadow-card">
-                  <Link to="/products/$slug" params={{ slug: row.product.slug }} className="w-24 h-24 sm:w-28 sm:h-28 shrink-0 rounded-xl overflow-hidden bg-muted">
-                    {row.product.image_url && <img src={row.product.image_url} alt={row.product.name} className="w-full h-full object-cover" />}
-                  </Link>
+                  <Link to="/products/$slug" params={{ slug: row.product.slug }} className="w-24 h-24 sm:w-28 sm:h-28 shrink-0 rounded-xl overflow-hidden bg-muted flex items-center justify-center">
+                  <img src={row.product.image_url?.includes("assets-v1")? row.product.name.toLowerCase().includes("bedsheet")? "PASTE_BEDSHEET_IMAGE_LINK_HERE": row.product.name.toLowerCase().includes("mixer")? "https://i.pinimg.com/1200x/3c/bd/bb/3cbdbbb539b88c0d5ff6425e7af71d8e.jpg": row.product.name.toLowerCase().includes("boat airdopes")? "https://i.pinimg.com/736x/2f/9c/11/2f9c112fecfc6ed59ce3165d837c0d5b.jpg": row.product.name.toLowerCase().includes("watch")? "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500": "PASTE_DEFAULT_IMAGE_LINK_HERE": row.product.image_url}/>
+
+                    </Link>
+                      
+
                   <div className="flex-1 min-w-0">
                     <Link to="/products/$slug" params={{ slug: row.product.slug }} className="font-semibold line-clamp-2 hover:text-primary">{row.product.name}</Link>
+                    
                     {row.product.brand && <div className="text-xs text-muted-foreground mt-0.5">{row.product.brand}</div>}
                     <div className="flex items-baseline gap-2 mt-2">
                       <span className="font-bold text-lg">{inr(Number(row.product.price) * row.quantity)}</span>

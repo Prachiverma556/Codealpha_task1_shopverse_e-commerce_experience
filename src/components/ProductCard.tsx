@@ -24,7 +24,7 @@ export type Product = {
 const getProductImage = (product: Product) => {
   const name = product.name.toLowerCase();
 
-  if (name.includes("airdrop") || name.includes("earbud")) return "https://i.pinimg.com/736x/87/25/b0/8725b061048f84d13ac5726262a737b6.jpg";
+  if (name.includes("airdrop") || name.includes("earbud")) return "https://i.pinimg.com/736x/2f/9c/11/2f9c112fecfc6ed59ce3165d837c0d5b.jpg";
   if (name.includes("smartwatch") || name.includes("colorfit")) return "https://i.pinimg.com/736x/44/8d/93/448d933b4303f88b318f9a416bd225f4.jpg";
   if (name.includes("speaker") || name.includes("jbl")) return "https://i.pinimg.com/1200x/9b/04/50/9b045055e6c7aa939f8aa111eef27ed1.jpg";
   if (name.includes("kurti") || name.includes("biba")) return "https://i.pinimg.com/736x/ce/cb/db/cecbdb9e73f329846d2bb7f2cfb4bee3.jpg";
@@ -32,39 +32,41 @@ const getProductImage = (product: Product) => {
   if (name.includes("mixer") || name.includes("grinder")) return "https://i.pinimg.com/1200x/3c/bd/bb/3cbdbbb539b88c0d5ff6425e7af71d8e.jpg";
   if (name.includes("hawkins") || name.includes("cookware"))
   return "https://i.pinimg.com/1200x/3b/17/75/3b177547cb0a3ae20494f4b620d7a744.jpg";
+
   if (name.includes("mouse")) return "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=600";
   if (name.includes("face wash")) return "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600";
   if (name.includes("thermosteel") || name.includes("bottle")) return "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600";
-if (name.includes("saree") || name.includes("banarasi"))
+  if (name.includes("saree") || name.includes("banarasi"))
   return "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600";
 
-if (name.includes("shirt") || name.includes("peter england"))
+  if (name.includes("shirt") || name.includes("peter england"))
   return "https://i.pinimg.com/736x/09/ff/2f/09ff2f0e3289e989fb1ba5e6ea802ad2.jpg";
 
-if (name.includes("cookware") || name.includes("hawkins"))
+  if (name.includes("cookware") || name.includes("hawkins"))
   return "https://images.unsplash.com/photo-1584990347449-a590286d7c13?w=600";
 
-if (name.includes("kurta") || name.includes("kurti") || name.includes("biba"))
+  if (name.includes("kurta") || name.includes("kurti") || name.includes("biba"))
   return "https://images.unsplash.com/photo-1583391733981-849840f0e6f0?w=600";
 
-if (name.includes("watch"))
+  if (name.includes("watch"))
   return "https://i.pinimg.com/736x/44/8d/93/448d933b4303f88b318f9a416bd225f4.jpg";
 
-if (name.includes("speaker"))
+  if (name.includes("speaker"))
   return "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600";
 
-if (name.includes("earbuds") || name.includes("airdopes"))
+  if (name.includes("earbuds") || name.includes("airdopes"))
   return "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=600";
 
-if (name.includes("kitchen") || name.includes("utensil"))
+  if (name.includes("kitchen") || name.includes("utensil"))
   return "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600";
-if (name.includes("puma") || name.includes("sneaker") || name.includes("shoe"))
+
+  if (name.includes("puma") || name.includes("sneaker") || name.includes("shoe"))
   return "https://i.pinimg.com/736x/c6/49/6b/c6496b9ea250f94a41d0db27f99ecfc7.jpg";
 
-if (name.includes("bedsheet") || name.includes("bombay dyeing"))
+  if (name.includes("bedsheet") || name.includes("bombay dyeing"))
   return "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600";
 
-if (name.includes("power bank") || name.includes("samsung"))
+  if (name.includes("power bank") || name.includes("samsung"))
   return "https://i.pinimg.com/736x/a8/87/cc/a887cccc25ba0a538ebafd7855a06a6e.jpg";
 
   return product.image_url || "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=600";
